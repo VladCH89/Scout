@@ -1,6 +1,6 @@
 # Product Opportunity Scout
 
-Run: **2026-11-23T17:54:58+00:00** · data file: `2026-11-23.json`
+Run: **2026-11-30T18:57:42+00:00** · data file: `2026-11-30.json`
 
 | Metric | Value |
 | --- | --- |
